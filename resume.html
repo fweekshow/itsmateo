@@ -85,6 +85,19 @@ header.top {
   text-decoration: none;
   border-bottom: 1px dotted var(--ink-4);
 }
+.selected {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  line-height: 1.45;
+  color: var(--ink-2);
+  margin: 0 0 6pt;
+}
+.selected span { white-space: nowrap; }
+.selected span:not(:last-child)::after {
+  content: "  ·  ";
+  color: var(--ink-4);
+}
+.selected span.end::after { content: none; }
 
 /* ── Note callout (used for the Emmy credit) ────────────── */
 .note {
@@ -207,6 +220,11 @@ footer.foot {
     </div>
   </header>
 
+  <p class="selected">
+    <span>4× Base grant recipient</span><span>3× Base accelerator programs</span><span class="end">2× agents built for Coinbase events</span><br>
+    <span>Assistant to Dave Navarro, 3 years</span><span>Emmy-winning honors, Deadwood</span>
+  </p>
+
   <h2 class="section">Now</h2>
 
   <div class="role">
@@ -214,7 +232,7 @@ footer.foot {
       <div class="title">Founder &amp; CEO · <a href="https://basemate.app">Basemate</a></div>
       <div class="org">A money messaging network on Base</div>
       <div class="desc">
-        Send money to anyone, anywhere in the world with just a text. Powered by an agent with a phone number inside iMessage and WhatsApp. Idle balances earn yield; trades happen in chat. 12K+ users. Accepted into Base Batches 002 and Circuit Accelerator Singapore.
+        Send money to anyone, anywhere in the world with just a text. Powered by an agent with a phone number inside iMessage and WhatsApp. Idle balances earn yield; trades happen in chat. 12K+ users. 4× Base grants and 3× Base accelerators, including Base Batches 002 and Circuit Accelerator Singapore.
       </div>
     </div>
     <div class="when">2025 – present</div>
@@ -309,11 +327,6 @@ footer.foot {
         TypeScript · Next.js · Node · Bun · Elysia · LangChain · XMTP · Base L2 · Arc · Coinbase CDP · Privy · Pimlico · Uniswap v4 · Prisma · Postgres · PGlite · Vertex AI · Gemini · GCP · SwiftUI (iOS). HIPAA / 42 CFR Part 2. Crisis intervention, clinical ops, DEA compliance, team leadership.
       </div>
     </div>
-  </div>
-
-  <div class="note">
-    <span class="note-label">Note</span>
-    <span class="note-body"><strong>Primetime Emmy contributor.</strong> Outstanding Art Direction for a Single-Camera Series · HBO's <em>Deadwood</em> · 2005.</span>
   </div>
 
 </div>

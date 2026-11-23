@@ -1806,6 +1806,44 @@ sup.fn {
 }
 .sb-pdf p { font-family: var(--font-wiki); font-size: 13px; color: var(--ink-2); margin-bottom: 10px; }
 
+.sb-selected { padding-bottom: 6px; }
+.sb-selected ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.sb-selected li {
+  font-family: var(--font-wiki);
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink);
+  padding: 5px 0;
+  border-bottom: 1px dotted var(--ink-5);
+}
+.sb-selected li:last-child { border-bottom: none; padding-bottom: 2px; }
+.sb-selected .n {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--coral-deep);
+  margin-right: 6px;
+}
+.sb-selected .sub {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-top: 1px;
+}
+.sb-selected a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--coral-deep);
+}
+.sb-selected a:hover { background: var(--coral-tint); }
+
 .stat-row {
   display: flex;
   justify-content: space-between;
