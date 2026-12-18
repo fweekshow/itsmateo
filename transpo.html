@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Matthew Ross Meakin · Transportation Resume</title>
+<meta name="description" content="Transportation resume for Matthew 'Mateo' Meakin. CDL-A driver, Teamsters Hollywood Local 399, Los Angeles." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   itsmateo.wtf — resume
+   One page. One column. Serif body, mono meta.
+   Print: Letter, 0.6in margins, no chrome, no colors.
+   ============================================================ */
+
+:root {
+  --ink: #111;
+  --ink-2: #333;
+  --ink-3: #666;
+  --ink-4: #999;
+  --rule: #d8d8d8;
+  --paper: #fff;
+  --page-bg: #eee;
+  --accent: #0b4a2f; /* conservative deep green, used sparingly for links only */
+
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  background: var(--page-bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 9.5pt;
+  line-height: 1.3;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: 8.5in;
+  min-height: 11in;
+  margin: 0.5in auto;
+  padding: 0.4in 0.55in;
+  background: var(--paper);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+
+/* ── Header ──────────────────────────────────────────────── */
+header.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1in;
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 6pt;
+  margin-bottom: 8pt;
+}
+.top .id h1 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 18pt;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+.top .id .tag {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 9.5pt;
+  color: var(--ink-2);
+  margin-top: 2pt;
+}
+.top .id .slogan {
+  font-family: var(--font-body);
+  font-size: 9.5pt;
+  color: var(--ink);
+  margin-top: 5pt;
+}
+.top .meta {
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  color: var(--ink-2);
+  text-align: right;
+  line-height: 1.45;
+}
+.top .meta a {
+  color: var(--ink-2);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--ink-4);
+}
+.selected {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  line-height: 1.45;
+  color: var(--ink-2);
+  margin: 0 0 6pt;
+}
+.selected span { white-space: nowrap; }
+.selected span:not(:last-child)::after {
+  content: "  ·  ";
+  color: var(--ink-4);
+}
+.selected span.end::after { content: none; }
+
+/* ── Note callout (used for the Emmy credit) ────────────── */
+.note {
+  display: flex;
+  align-items: baseline;
+  gap: 10pt;
+  padding: 5pt 9pt;
+  margin: 10pt 0 0;
+  background: #f6f4ee;
+  border-left: 2px solid var(--ink);
+  font-size: 9.75pt;
+  line-height: 1.35;
+}
+.note-label {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.note-body { color: var(--ink); }
+
+/* ── Section headings ───────────────────────────────────── */
+h2.section {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 8pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 1pt;
+  margin: 8pt 0 4pt;
+}
+
+/* ── Role entry ─────────────────────────────────────────── */
+.role {
+  display: grid;
+  grid-template-columns: 1fr 1.1in;
+  gap: 10pt;
+  margin-bottom: 5pt;
+}
+.role:last-child { margin-bottom: 0; }
+.role .what .title {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 10.5pt;
+  line-height: 1.2;
+}
+.role .what .org {
+  font-family: var(--font-body);
+  font-size: 9.5pt;
+  color: var(--ink-2);
+  margin-top: 0;
+}
+.role .what .desc {
+  font-size: 9.25pt;
+  line-height: 1.35;
+  color: var(--ink-2);
+  margin-top: 2pt;
+}
+.role .when {
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  color: var(--ink-3);
+  text-align: right;
+  padding-top: 2pt;
+  white-space: nowrap;
+}
+
+/* ── Link style ─────────────────────────────────────────── */
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── Footer ─────────────────────────────────────────────── */
+footer.foot {
+  margin-top: 8pt;
+  padding-top: 4pt;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  color: var(--ink-3);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ── Print rules ────────────────────────────────────────── */
+@media print {
+  html, body { background: #fff; }
+  .page {
+    width: 100%;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    overflow: hidden;
+    page-break-after: avoid;
+  }
+  @page { size: letter; margin: 0.38in 0.5in; }
+  a { color: var(--ink); text-decoration: none; }
+  .top .meta a { border-bottom: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <header class="top">
+    <div class="id">
+      <h1>Matthew Ross Meakin</h1>
+      <div class="tag">CDL-A, Teamsters Hollywood Local 399, Los Angeles</div>
+    </div>
+    <div class="meta">
+      <div><a href="mailto:mateo@basemate.app">mateo@basemate.app</a></div>
+      <div><a href="tel:+18185306378">+1 (818) 530-6378</a></div>
+      <div>Los Angeles, CA (Van Nuys)</div>
+    </div>
+  </header>
+
+  <p class="selected">
+    <span>3× Coinbase accelerators</span><span>4× Coinbase grants</span><span>2× agents built for Coinbase events</span>
+  </p>
+
+  <h2 class="section">Driving experience</h2>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Transportation · Teamsters Hollywood Local 399</div>
+      <div class="desc">
+        On-set logistics for <em>The Matrix Resurrections</em> (Warner Bros.), <em>Grace &amp; Frankie</em> (Netflix), and national Walmart campaigns. Duties covered on-set transportation logistics and vehicle coordination. Union member, current.
+      </div>
+    </div>
+    <div class="when">2019 – 2023</div>
+  </div>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Personal Assistant &amp; Driver · Dave Navarro</div>
+      <div class="desc">
+        Private driving and day-to-day support for a high-profile principal across Los Angeles. Discreet, reliable, calm under pressure.
+      </div>
+    </div>
+    <div class="when">3 years</div>
+  </div>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Interventionist &amp; Sober Companion</div>
+      <div class="org">Private practice · Los Angeles</div>
+      <div class="desc">
+        1-on-1 work for high-profile clients, including client transport to treatment facilities and post-discharge continuity of care.
+      </div>
+    </div>
+    <div class="when">2023 – present</div>
+  </div>
+
+  <h2 class="section">Licenses &amp; credentials</h2>
+
+  <div class="role">
+    <div class="what" style="grid-column: 1 / -1;">
+      <div class="desc" style="margin-top: 0;">
+        CDL-A, California. DOT Medical Examiner's Certificate, current (renewed 2025). Teamsters Hollywood Local 399.<br>
+        Extensive Los Angeles route knowledge: Westside, Beverly Hills, Bel Air, Malibu, Hollywood, San Fernando Valley.
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section">Other experience</h2>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Founder &amp; CEO · Basemate</div>
+      <div class="org">A money messaging network on Coinbase</div>
+      <div class="desc">
+        Send money to anyone, anywhere in the world with just a text. Powered by an agent with a phone number inside iMessage and WhatsApp. 12K+ users. 3× Coinbase accelerator programs and 4× Coinbase grants.
+      </div>
+    </div>
+    <div class="when">2025 – present</div>
+  </div>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Founder &amp; CEO · The Currency Terminal</div>
+      <div class="desc">
+        Create a market against any stablecoin. Fees paid in the local currency. Built on Coinbase and Arc. Partnered with Feel.cash (Coinbase Ventures + Lattice). Smart-wallet login powered by Privy.
+      </div>
+    </div>
+    <div class="when">2026 – present</div>
+  </div>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Builder · Coinbase AI agents</div>
+      <div class="org">Basecamp · DevConnect</div>
+      <div class="desc">
+        Shipped two official AI agents for Coinbase's events team, deployed live at <em>Basecamp</em> and <em>DevConnect</em>. Built through Basemate.
+      </div>
+    </div>
+    <div class="when">2025</div>
+  </div>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Founder &amp; CTO · Beora Care</div>
+      <div class="org">HIPAA-compliant AI platform for behavioral health</div>
+      <div class="desc">
+        Founded the company and served as CTO through early 2026. Clinical operating system organized around the principle that <em>every patient is an article</em>.
+      </div>
+    </div>
+    <div class="when">2024 – 2026</div>
+  </div>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Chief Technology Officer · Evergreen Fund</div>
+      <div class="org">Los Angeles treatment facility · also Director of Operations, Med Room Manager, Technician</div>
+      <div class="desc">
+        Entered as a patient on scholarship after homelessness on Skid Row; hired onto staff. Advanced Technician → CTO in three years.
+      </div>
+    </div>
+    <div class="when">2021 – 2024</div>
+  </div>
+
+  <h2 class="section">Also</h2>
+
+  <div class="role">
+    <div class="what">
+      <div class="title">Founder · Overdose LA</div>
+      <div class="org">Street-level harm reduction · Los Angeles</div>
+      <div class="desc">
+        Distributes food, naloxone, and clean equipment to unhoused individuals on Skid Row and surrounding encampments.
+      </div>
+    </div>
+    <div class="when">ongoing</div>
+  </div>
+
+  <h2 class="section">Stack</h2>
+
+  <div class="role">
+    <div class="what" style="grid-column: 1 / -1;">
+      <div class="desc" style="margin-top: 0;">
+        TypeScript · Next.js · Node · Bun · Elysia · LangChain · XMTP · Coinbase L2 · Arc · Coinbase CDP · Privy · Pimlico · Uniswap v4 · Prisma · Postgres · PGlite · Vertex AI · Gemini · GCP · SwiftUI (iOS). HIPAA / 42 CFR Part 2. Crisis intervention, clinical ops, DEA compliance, team leadership.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
